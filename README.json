@@ -16,10 +16,10 @@
             "language": "Svelte",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T16:00:01Z",
-            "open_issues": 237,
+            "open_issues": 259,
             "owner": "open-webui",
             "repo": "open-webui",
-            "stars": 159707,
+            "stars": 159778,
             "topics": [
               "ai",
               "llm",
@@ -52,11 +52,11 @@
             "id": 643445235,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T08:47:19Z",
-            "open_issues": 1369,
+            "last_commit": "2026-11-29T08:49:28Z",
+            "open_issues": 1388,
             "owner": "lobehub",
             "repo": "lobehub",
-            "stars": 86222,
+            "stars": 86242,
             "topics": [
               "agent",
               "agent-collaboration",
@@ -88,7 +88,7 @@
             "open_issues": 772,
             "owner": "nomic-ai",
             "repo": "gpt4all",
-            "stars": 77343,
+            "stars": 77340,
             "topics": [
               "ai-chat",
               "llm-inference"
@@ -112,7 +112,7 @@
             "open_issues": 871,
             "owner": "oobabooga",
             "repo": "textgen",
-            "stars": 47756,
+            "stars": 47758,
             "topics": []
           },
           "first_seen": "2026-08-28T12:58:16.366Z"
@@ -129,11 +129,11 @@
             "id": 204086862,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T04:32:27Z",
-            "open_issues": 1212,
+            "last_commit": "2026-11-29T04:32:10Z",
+            "open_issues": 1214,
             "owner": "streamlit",
             "repo": "streamlit",
-            "stars": 46529,
+            "stars": 46546,
             "topics": [
               "agents",
               "business-intelligence",
@@ -165,10 +165,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T17:45:57Z",
-            "open_issues": 121,
+            "open_issues": 127,
             "owner": "gradio-app",
             "repo": "gradio",
-            "stars": 44178,
+            "stars": 44186,
             "topics": [
               "data-analysis",
               "data-science",
@@ -204,7 +204,7 @@
             "open_issues": 562,
             "owner": "SillyTavern",
             "repo": "SillyTavern",
-            "stars": 36172,
+            "stars": 36201,
             "topics": [
               "ai",
               "chat",
@@ -229,7 +229,7 @@
             "open_issues": 22,
             "owner": "PromtEngineer",
             "repo": "localGPT",
-            "stars": 22188,
+            "stars": 22185,
             "topics": []
           },
           "first_seen": "2026-08-28T12:58:16.366Z"
@@ -246,11 +246,11 @@
             "id": 614637892,
             "language": "C++",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T13:56:37Z",
-            "open_issues": 552,
+            "last_commit": "2026-11-29T08:38:08Z",
+            "open_issues": 555,
             "owner": "LostRuins",
             "repo": "koboldcpp",
-            "stars": 12418,
+            "stars": 12421,
             "topics": [
               "gemma",
               "ggml",
@@ -282,7 +282,7 @@
             "open_issues": 328,
             "owner": "h2oai",
             "repo": "h2ogpt",
-            "stars": 11918,
+            "stars": 11916,
             "topics": [
               "ai",
               "chatgpt",
@@ -318,7 +318,7 @@
             "open_issues": 333,
             "owner": "huggingface",
             "repo": "chat-ui",
-            "stars": 11062,
+            "stars": 11063,
             "topics": [
               "chatgpt",
               "hacktoberfest",
@@ -370,7 +370,7 @@
             "open_issues": 49,
             "owner": "the-open-agent",
             "repo": "openagent",
-            "stars": 5757,
+            "stars": 5759,
             "topics": [
               "agent",
               "agentic",
@@ -411,7 +411,7 @@
             "open_issues": 33,
             "owner": "serge-chat",
             "repo": "serge",
-            "stars": 5685,
+            "stars": 5684,
             "topics": [
               "alpaca",
               "docker",
@@ -746,7 +746,7 @@
             "id": 1081555997,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-28T03:48:06Z",
+            "last_commit": "2026-11-28T16:44:10Z",
             "open_issues": 39,
             "owner": "sandialabs",
             "repo": "atlas-ui-3",
@@ -826,7 +826,7 @@
             "id": 952937903,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T08:52:12Z",
+            "last_commit": "2026-11-29T08:22:59Z",
             "open_issues": 0,
             "owner": "techfreaque",
             "repo": "next-vibe",
@@ -904,7 +904,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:58:04.968Z",
+    "last_updated": "2026-11-29T08:53:29.312Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Large Language Model (LLM) Web User Interfaces.",
